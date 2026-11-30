@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="testdic.Business/testdic.Business.csproj" />
+  <Project Path="testdic/testdic.csproj" />
+</Solution>
